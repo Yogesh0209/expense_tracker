@@ -1,0 +1,23 @@
+# build
+target/
+build/
+node_modules/
+dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# secrets and local config
+.env
+*.env
+application-local.properties
+
+# misc
+*.log
+HELP.md
+.DS_Store
